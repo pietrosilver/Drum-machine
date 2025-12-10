@@ -1,0 +1,420 @@
+body {
+    background: grey;
+    font-family: Tahoma;
+}
+
+main {
+    width: 100dvw;
+    height:100dvh;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+#drum-machine {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ flex-direction: row;
+ gap:5em;
+ width:65dvw;
+ height: 65dvh;
+ background: black;
+ border: 2px solid white;
+ border-radius: 20px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 6em 6em 6em;
+    place-content: center;
+    gap:1em;
+    width:30dvw;
+    height: 50dvh;
+    border: 2px solid white;
+    border-radius: 10px;
+    background: grey;
+}
+
+.drum-pad {
+    background: black;
+    color: white;
+    width:60px;
+    height: 60px;
+    border: 2px solid white;
+    border-radius: 20%;
+    box-shadow: 1px 1px 5px 5px black;
+}
+
+.drum-pad:active {
+    background: green;
+    transform: scale(0.9);
+    box-shadow: 1px 1px 5px 5px green;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:15px;
+    border: 1px solid white;
+    border-radius: 15px;
+    width:20dvw;
+    height: 60dvh;
+    background: grey;
+}
+
+#select-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid white;
+    width:15dvw;
+    height: 15dvh;
+    background: black;
+}
+
+#select {
+ display: flex;
+ flex-direction: row;
+ border:2px solid white;
+ border-radius: 5px;
+ width:5dvw;
+ height: 3dvh;
+}
+
+#select-inner {
+    width: 2dvw;
+    height: 2dvh;
+    border-radius: 20%;
+    padding-block: 3px;
+    transition: 1s;
+}
+
+#select-inner:hover, .drum-pad:hover {
+    cursor: pointer;
+}
+
+#on-off {
+    transition: 1s;
+}
+
+#range-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:25px;
+    border: 2px solid white;
+    width: 15dvw;
+    height: 35dvh;
+    background: black;
+}
+
+#display-pad {
+    width:13dvw;
+    height: 8dvh;
+    border: 2px solid white;
+    transition: 1s;
+}
+
+#display {
+  text-align: center;
+  color: white
+}
+
+.volume-display {
+    color: white;
+}
+
+.color-on {
+    background: green;
+}
+
+.side-on {
+justify-content: right;
+}
+
+.change-color {
+    background: red;
+}
+
+.change-side {
+    justify-content: left;
+}
+
+.color-text-on {
+    color: green;
+}
+
+.change-color-text {
+    color:red;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+    background: grey;
+    border: 2px solid white;
+    border-radius: 40px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    
+     cursor: pointer;
+    background: grey;
+}
+
+.pad-key {
+    text-align: center;
+}
+
+.click {
+    background: green;
+    transform: scale(0.9);
+    box-shadow: 1px 1px 5px 5px green;
+}
+
+.btn-normal {
+    background: grey;
+    transform: scale(1.0);
+    box-shadow: 1px 1px 5px 5px grey;
+}
+
+/*Media query para celular em pé */ 
+
+@media (max-width:600px) and (orientation: portrait) {
+    #drum-machine {
+        width:95dvw;
+        gap:1.3em;
+    }
+    .container {
+    width: 50dvw;
+    grid-template-columns: 40px 40px 40px;
+    grid-template-rows: 4em 4em 4em;
+    }
+
+    .drum-pad {
+        width:40px;
+        height: 40px;
+    }
+    
+  .pad-key {
+    font-size: 14px;
+  }
+
+   .controls {
+    width: 30dvw;
+ }
+
+  #select-container {
+    width:25dvw;
+ }
+
+ #select {
+    width:40px;
+    height: 15px;
+ }
+
+ #select-inner {
+  width:20px;
+  height: 8px;
+  padding-block: 4px;
+ }
+
+ #on-off {
+    font-size: 14px;
+ }
+
+ #range-container {
+    width: 25dvw;
+ }
+
+ #display-pad {
+    width:70px;
+    height: 4dvh;
+ }
+
+ #display {
+    font-size: 11px;
+ }
+
+ .volume-display {
+    font-size: 12px;
+ }
+ .volume-bar {
+    width: 75px;
+ }
+}
+
+/* Media para celular deitado */
+
+@media (max-height:500px) and (orientation:landscape) {
+    #drum-machine {
+        width:80dvw;
+        height: 90dvh;
+        gap: 2em;
+    }
+
+    .container {
+    width: 40dvw;
+    height: 70dvh;
+    grid-template-columns: 3em 3em 3em;
+    grid-template-rows: 3em 3em 3em;
+    }
+
+   .drum-pad{
+    width:40px;
+    height: 40px;
+   }
+
+   .pad-key {
+    font-size: 14px;
+   }
+
+   .controls {
+    width:25dvw;
+    height: 80dvh;
+   }
+
+   #select-container {
+    height: 25dvh;
+   }
+   
+   #select {
+    height: 15px;
+   }
+
+   #select-inner {
+    height:9px;
+   }
+
+   #range-container {
+    height: 45dvh;
+   }
+
+   #display-pad {
+    margin-top: 10px;
+    height: 8dvh;
+   }
+   #on-off ,#display, .volume-display {
+    font-size: 11px;
+   }
+
+   .volume-bar {
+    width:70px;
+   }
+}
+
+/* Media query para tablets em pé ou dispositivos de 768px até 1200px */
+
+@media (min-width:700px) and (max-width:1200px) and (orientation: portrait) {
+    #drum-machine {
+        width:90dvw;
+        gap: 2em;
+    }
+    
+    .container {
+        width:45dvw;
+        grid-template-columns: 5em 5em 5em;
+        grid-template-rows: 6em 6em 6em;
+    }
+
+    .controls {
+        width:30dvw;
+    }
+
+    #select-container, #range-container {
+        width:20dvw;
+    }
+    
+    #select {
+        width:40px;
+        height: 20px;
+    }
+
+    #select-inner {
+        width:20px;
+        height: 15px;
+    }
+
+    #display-pad {
+        width:15dvw;
+        height: 5dvh;
+    }
+
+    .volume-bar {
+        width:15dvw;
+    }
+}
+
+/* Media query para tablets ou dispositivos com height de 1400px */
+@media (min-height: 700px) and (max-height:1400px) and (orientation: landscape) {
+    #drum-machine {
+        gap:2em;
+    }
+    .container {
+        grid-template-columns: 4em 4em 4em;
+    }
+    .drum-pad {
+        width:50px;
+        height: 50px;
+    }
+    
+    #select-inner {
+        padding-block: 4px;
+    }
+
+    #display-pad {
+        height: 6dvh;
+    }
+}
+
+/* Media para laptops */ 
+
+@media (min-width:1000px) and (max-width:1200px) {
+    
+    #drum-machine {
+        gap: 2em;
+    }
+
+    .container {
+        width:35dvw;
+        grid-template-columns: 5em 5em 5em;
+    }
+}
+
+/* Media query pra corrigir renderização bugada do surface duo */
+@media (width:540px) and (height:720px) {
+    .container {
+        width:45dvw;
+        grid-template-columns: 3em 3em 3em;
+    }
+}
+
+@media (width:540px) and (height:720px), (width:720px) and (height:540px) {
+    #drum-machine {
+        width:80dvw;
+        gap:2em;
+    }
+    .container {
+        width:40dvw;
+    grid-template-columns: 4em 4em 4em;
+    }
+
+    #select-container {
+        height: 17dvh;
+    }
+
+    #display-pad {
+        height: 6dvh;
+    }
+
+    #on-off, #display, .volume-display {
+        font-size: 12px;
+    }
+
+    .volume-bar {
+        width:12dvw;
+    }
+}
